@@ -1,0 +1,4 @@
+model,gpu,batch_size,prompt_length,generate_length,throughput_tok_s,ttft_ms,tpot_ms,vram_gb,power_w,temp_c,timestamp
+Qwen/Qwen3-8B,NVIDIA Unknown,1,512,128,382.5,175,2.5,16.8,470,74,2026-06-03 02:46:48
+Qwen/Qwen3-8B,NVIDIA Unknown,4,512,128,1530.0,250,3.4,19.2,530,80,2026-06-03 02:46:48
+Qwen/Qwen3-8B,NVIDIA Unknown,8,512,128,3048.28,350,4.6,22.4,610,88,2026-06-03 02:46:48

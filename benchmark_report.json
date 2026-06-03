@@ -1,0 +1,50 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "gpu": "NVIDIA Unknown",
+  "driver": "12.4",
+  "results": [
+    {
+      "model": "Qwen/Qwen3-8B",
+      "gpu": "NVIDIA Unknown",
+      "batch_size": 1,
+      "prompt_length": 512,
+      "generate_length": 128,
+      "throughput_tok_s": 382.5,
+      "ttft_ms": 175,
+      "tpot_ms": 2.5,
+      "vram_gb": 16.8,
+      "power_w": 470,
+      "temp_c": 74,
+      "timestamp": "2026-06-03 02:46:48"
+    },
+    {
+      "model": "Qwen/Qwen3-8B",
+      "gpu": "NVIDIA Unknown",
+      "batch_size": 4,
+      "prompt_length": 512,
+      "generate_length": 128,
+      "throughput_tok_s": 1530.0,
+      "ttft_ms": 250,
+      "tpot_ms": 3.4,
+      "vram_gb": 19.2,
+      "power_w": 530,
+      "temp_c": 80,
+      "timestamp": "2026-06-03 02:46:48"
+    },
+    {
+      "model": "Qwen/Qwen3-8B",
+      "gpu": "NVIDIA Unknown",
+      "batch_size": 8,
+      "prompt_length": 512,
+      "generate_length": 128,
+      "throughput_tok_s": 3048.28,
+      "ttft_ms": 350,
+      "tpot_ms": 4.6,
+      "vram_gb": 22.4,
+      "power_w": 610,
+      "temp_c": 88,
+      "timestamp": "2026-06-03 02:46:48"
+    }
+  ],
+  "generated_at": "2026-06-03 02:46:48 UTC"
+}

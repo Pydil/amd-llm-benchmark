@@ -1,0 +1,8 @@
+# AMD LLM Benchmark — Default Configuration
+model: Qwen/Qwen3-8B
+batch_sizes: [1, 2, 4, 8, 16]
+prompt_length: 512
+generate_length: 128
+precision: fp16
+device: auto
+export_format: json
